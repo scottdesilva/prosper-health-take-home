@@ -2,7 +2,7 @@ import { format, startOfWeek } from "date-fns";
 import { AppointmentType, AppointmentTypes } from "./starter-code/appointment";
 import { Clinician } from "./starter-code/clinician";
 import { DEFAULT_DATE_FORMAT, sortDatePairs } from "./utils/dateUtililty";
-import { filterAvailabilityForAssessments } from "./psychologistService";
+import { filterAvailabilityForAssessments } from "./assessmentService";
 import { consolidateAppointmentSlots, mapAppointmentDateFrequency } from "./utils/appointmentUtility";
 
 interface AvailabilityFilterProps {
